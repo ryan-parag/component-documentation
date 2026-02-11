@@ -1,35 +1,44 @@
 import { Avatar as AvatarBase } from '@base-ui/react/avatar';
+import { cva, type VariantProps } from 'class-variance-authority';
+import { clsx, type ClassValue } from 'clsx';
+import { twMerge } from 'tailwind-merge';
 
-export function Avatar({ className, size, src }: { className?: string; size?: string; src?: string }) {
+/**
+ * Utility to merge tailwind classes without conflicts
+ */
+function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
 
-  const renderSize = (size: string) => {
-    switch (size) {
-      case "lg":
-        return 'h-12 w-12';
-        break;
-      case "md":
-        return 'h-10 w-10';
-        break;
-      case "sm":
-        return 'h-8 w-8';
-        break;
-      default:
-        return 'h-10 w-10';
-        break;
-    }
+export const avatarVariants = cva(
+  "inline-flex size-12 items-center justify-center overflow-hidden rounded-full bg-[var  (--color-data-gray-shade-1,#6D6D6D)] align-middle text-base font-medium text-brand-oc-black select-none border border-[var(--color-data-gray-tint-1,#D1D1D1)]",
+  {
+    variants: {
+      size: {
+        sm: 'h-8 w-8 text-sm',
+        md: 'h-10 w-10 text-base',
+        lg: 'h-12 w-12 text-lg',
+        xl: 'h-16 w-16 text-2xl',
+      },
+    },
+    defaultVariants: {
+      size: 'md',
+    },
   }
+);
 
-  return (
-    <AvatarBase.Root className={`inline-flex size-12 items-center justify-center overflow-hidden rounded-full bg-[var  (--color-data-gray-shade-1,#6D6D6D)] align-middle text-base font-medium text-brand-oc-black select-none ${renderSize(size)} ${className || ''}`}>
+export function Avatar({ className, size, src, text }: { className?: string; size?: string; src?: string, text?: string }) {
+  return(
+    <AvatarBase.Root className={cn(avatarVariants({ size, className }))}>
       <AvatarBase.Image
         src={src}
-        width="48"
-        height="48"
+        width="120"
+        height="120"
         className="size-full object-cover"
       />
-      <AvatarBase.Fallback className="flex size-full items-center justify-center text-base bg-[var(--color-background-gray,#E6E6E6)] text-brand-oc-black">
-        OC
+      <AvatarBase.Fallback className="flex size-full items-center justify-center bg-[var(--color-background-gray,#E6E6E6)] text-brand-oc-black">
+        {text ? text : 'OC'}
       </AvatarBase.Fallback>
     </AvatarBase.Root>
-  );
+  )
 }

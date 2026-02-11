@@ -31,6 +31,7 @@ export const Default: Story = {
     variant: 'default',
     size: 'md'
   },
+  
   render: (args) => {
     return <Button {...args}>Label</Button>;
   },
