@@ -12,7 +12,7 @@ function cn(...inputs: ClassValue[]) {
 }
 
 export const buttonVariants = cva(
-  "relative inline-flex items-center justify-center font-roboto font-normal rounded-none transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-pink focus:ring-2 focus:ring-offset-2 focus:ring-brand-pink disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none after:content-[''] after:absolute after:inset-0 after:rounded-none after:bg-black after:transition-opacity after:opacity-0",
+  "transform relative inline-flex items-center justify-center font-roboto font-normal rounded-none transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-pink focus:ring-2 focus:ring-offset-2 focus:ring-brand-pink cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none after:content-[''] after:absolute after:inset-0 after:rounded-none after:bg-black after:transition-opacity after:opacity-0 active:scale-[95%]",
   {
     variants: {
       variant: {

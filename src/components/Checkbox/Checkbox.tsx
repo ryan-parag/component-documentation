@@ -12,12 +12,12 @@ function cn(...inputs: ClassValue[]) {
 }
 
 export const checkboxVariants = cva(
-  "flex items-center gap-2 text-base text-primary-brand-oc-black disabled:cursor-not-allowed disabled:pointer-events-none disabled:opacity-50",
+  "flex items-center gap-2 text-base text-primary-brand-oc-black disabled:cursor-not-allowed data-disabled:pointer-events-none data-disabled:opacity-50",
   {
     variants: {
       variant: {
         default: 'px-0 py-0',
-        box: 'transition px-2 py-3 border border-[var(--color-data-gray-shade-1,#6D6D6D)] hover:border-[var(--primary-brand-oc-pink,#D40F7D)] rounded-none disabled:cursor-not-allowed disabled:pointer-events-none',
+        box: 'transition px-2 py-3 border border-[var(--color-data-gray-shade-1,#6D6D6D)] hover:border-[var(--primary-brand-oc-pink,#D40F7D)] rounded-none',
       },
     },
     defaultVariants: {
@@ -29,7 +29,7 @@ export const checkboxVariants = cva(
 export function Checkbox({ label, disabled, checked, variant, className }: { label: string, disabled?: boolean, checked?: boolean, variant?: string, className?: string }) {
   return (
     <div className="group">
-      <label id={label} aria-labelledby={label} name={label} label={label} className={cn(checkboxVariants({ variant, className }))}>
+      <label data-disabled={disabled} id={label} aria-labelledby={label} name={label} label={label} className={cn(checkboxVariants({ variant, className }))}>
         <CheckboxBase.Root
           disabled={disabled}
           checked={checked}

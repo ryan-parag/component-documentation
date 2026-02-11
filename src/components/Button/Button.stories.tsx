@@ -29,7 +29,8 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
   args: {
     variant: 'default',
-    size: 'md'
+    size: 'md',
+    disabled: false
   },
   
   render: (args) => {
@@ -40,7 +41,8 @@ export const Default: Story = {
 export const Secondary: Story = {
   args: {
     variant: 'secondary',
-    size: 'md'
+    size: 'md',
+    disabled: false
   },
   render: (args) => {
     return <Button {...args}>Label</Button>;
@@ -50,7 +52,8 @@ export const Secondary: Story = {
 export const Outline: Story = {
   args: {
     variant: 'outline',
-    size: 'md'
+    size: 'md',
+    disabled: false
   },
   render: (args) => {
     return <Button {...args}>Label</Button>;
@@ -60,7 +63,8 @@ export const Outline: Story = {
 export const Borderless: Story = {
   args: {
     variant: 'borderless',
-    size: 'md'
+    size: 'md',
+    disabled: false
   },
   render: (args) => {
     return <Button {...args}>Label</Button>;
@@ -70,7 +74,8 @@ export const Borderless: Story = {
 export const Inverse: Story = {
   args: {
     variant: 'inverse',
-    size: 'md'
+    size: 'md',
+    disabled: false
   },
   render: (args) => {
     return <Button {...args}>Label</Button>;
@@ -80,7 +85,8 @@ export const Inverse: Story = {
 export const OutlineInverse: Story = {
   args: {
     variant: 'outlineInverse',
-    size: 'md'
+    size: 'md',
+    disabled: false
   },
   render: (args) => {
     return <Button {...args}>Label</Button>;
