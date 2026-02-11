@@ -16,16 +16,16 @@ export const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: 'bg-[var(--primary-brand-oc-pink,#D40F7D)] text-white hover:after:opacity-20',
-        secondary: 'bg-[var(--primary-brand-oc-black,#000)] text-white hover:after:opacity-20',
-        outline: 'bg-transparent border border-[var(--primary-brand-oc-black,#000000)] text-[var(--primary-brand-oc-black,#000000)] hover:bg-[var(--primary-brand-oc-black,#000)] hover:text-white',
-        borderless: 'bg-transparent border border-transparent text-[var(--primary-brand-oc-black,#000000)] hover:bg-[var(--primary-brand-oc-black,#000)] hover:text-white',
-        inverse: 'bg-transparent border border-transparent text-white hover:bg-white hover:text-[var(--primary-brand-oc-black,#000)]',
-        outlineInverse: 'bg-transparent border border-white text-white hover:bg-white hover:text-[var(--primary-brand-oc-black,#000)]',
+        default: 'bg-[var(--primary-brand-oc-pink,#D40F7D)] text-white hover:after:opacity-10',
+        secondary: 'bg-[var(--primary-brand-oc-black,#000)] text-white after:bg-white hover:after:opacity-20',
+        outline: 'bg-transparent border border-[var(--primary-brand-oc-black,#000000)] text-[var(--primary-brand-oc-black,#000000)] hover:after:opacity-10',
+        borderless: 'bg-transparent border border-transparent text-[var(--primary-brand-oc-black,#000000)] hover:after:opacity-10',
+        inverse: 'bg-transparent border border-transparent text-white after:bg-white hover:after:opacity-20',
+        outlineInverse: 'bg-transparent border border-white text-white after:bg-white hover:after:opacity-20',
       },
       size: {
-        sm: 'px-3 py-2 text-sm',
-        md: 'px-4 py-2.5 text-base',
+        sm: 'px-2 py-1 text-sm',
+        md: 'px-3 py-2 text-base',
         lg: 'px-6 py-3 text-lg',
       },
     },
