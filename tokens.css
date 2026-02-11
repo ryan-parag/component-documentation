@@ -1,0 +1,49 @@
+/* Generated design tokens (CSS custom properties) */
+:root {
+  /* Brand */
+  --color-brand-oc-red: #CE1126;
+  --color-brand-oc-pink: #D40F7D;
+  --color-brand-oc-black: #000000;
+  --primary-brand-oc-pink: #D40F7D;
+  --primary-brand-oc-black: #000000;
+
+  /* Background */
+  --color-background-white: #FFFFFF;
+  --background-white: #FFFFFF;
+  --bg-white: #FFFFFF;
+  --bg-web: #FAFAFA;
+  --color-background-gray: #E6E6E6;
+  --color-background-web: #F8F8F8;
+
+  /* Text */
+  --color-text-primary-gray: #333333;
+  --text-primary: #333333;
+  --color-text-secondary-gray: #6D6D6D;
+
+  /* System (examples) */
+  --color-system-red-primary: #940420;
+  --color-system-red-dark: #660014;
+  --color-system-red-light: #F7DBDB;
+
+  --color-system-green-primary: #085D0F;
+  --color-system-green-dark: #053B05;
+  --color-system-green-light: #D7F9D7;
+
+  --color-system-blue-primary: #1A23CC;
+  --color-system-blue-dark: #060B6E;
+  --color-system-blue-light: #DBDDF5;
+
+  /* Data gray */
+  --color-data-gray-core: #959595;
+  --color-data-gray-tint-1: #D1D1D1;
+  --color-data-gray-tint-2: #BCBCBC;
+  --color-data-gray-tint-3: #A8A8A8;
+  --color-data-gray-shade-1: #6D6D6D;
+  --color-data-gray-shade-2: #585858;
+
+  /* Elevation */
+  --elevation-tooltip: 0 0 4px 0 rgba(0, 0, 0, 0.22);
+  --elevation-flyout: 0 4px 8px -2px rgba(0, 0, 0, 0.25);
+  --elevation-block-link: 0 12px 15px 0 rgba(0, 0, 0, 0.20);
+  --elevation-modal: 0 -1px 10px 0 rgba(0, 0, 0, 0.40);
+}

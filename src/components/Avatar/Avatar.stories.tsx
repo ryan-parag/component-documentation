@@ -1,0 +1,22 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { Avatar } from './Avatar';
+
+const meta: Meta<typeof Avatar> = {
+  title: 'Components/Avatar',
+  component: Avatar,
+  tags: ['autodocs'],
+};
+
+export default meta;
+type Story = StoryObj<typeof Avatar>;
+
+export const Interactive: Story = {
+  args: {},
+  render: () => (
+    <div className="flex gap-4">
+      <Avatar size="sm" src="https://mockmind-api.uifaces.co/content/human/222.jpg" text="OC"/>
+      <Avatar size="md" text="OC"/>
+      <Avatar size="lg" src="https://mockmind-api.uifaces.co/content/human/125.jpg" text="OC"/>
+    </div>
+  ),
+};

@@ -1,0 +1,21 @@
+@import '../../tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-roboto, 'Roboto', sans-serif);
+  color: var(--color-text-primary-gray, #333333);
+  background-color: var(--background-white, #FFFFFF);
+}
